@@ -1,7 +1,3 @@
-### **Getting Started**
-
-***
-
 **Installation**
 * https://www.anaconda.com/download/#windows
 * https://www.anaconda.com/download/#macos

@@ -3,6 +3,10 @@
 * https://www.anaconda.com/download/#macos
 * https://www.anaconda.com/download/#linux
 
+**Code Editor**   
+Personally, I prefer Visual Studio Code over any other Integrated Development Environments (IDE) due to its size & performance. You can use IDEs such as Thonny or Pycharm, but I won't be covering them in this tutorial.  
+Download Link: https://code.visualstudio.com/
+
 **To run .py files:**
 1. Open Command Line (cmd)/Terminal
 2. Go to the folder where the .py file is stored (`cd`)

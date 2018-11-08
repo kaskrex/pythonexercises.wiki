@@ -11,5 +11,9 @@ Output: 1
 4. There it is, now x definitely contains the value of 1. You can change what your variable stores just by adding another line of code. Let's change the value of x to a string that says "hey".  
 `x = "hey"`  
 Output: hey  
-5. 
-`print(x + y)`
+5. Let's create another variable, y, with a value of 6.
+`y = 6`
+6. And another variable, z, with a value of 6. Oh? Variable y also contains the value of 6, let's make variable z store that value from y.  
+`z = y`
+7. 
+`print(z + y)`

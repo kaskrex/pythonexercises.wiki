@@ -1,7 +1,7 @@
 
 ## `+` Addition
-Add numbers or strings together.
-Example:  
+Add numbers or strings together.  
+### Example:  
 1. Type `print(1 + 2)`  
 Output: `3`  
 > In our first example, a mathematical operation was performed on the numbers. Notice that since there wasn't a pair of open-inverted commas wrapped around the numbers, the computer interpreted them as **integers**.  

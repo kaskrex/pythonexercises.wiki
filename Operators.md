@@ -36,3 +36,12 @@ Output `1.33333333333`
 Output `1.33333333333`  
 > As you can see, even if you use a floating point number with an integer, floating point numbers take precedence over integers. _You could say, floating point numbers take precedence since they float above integers..._
 ## `%` Modulus
+Now this is a little special. Modulus is the remainder of a division equation. 
+    0 1 
+    - - 
+3 √ 0 4
+    - -
+   0 
+### Example: 
+Type `print(4%3)`  
+Output: `1`  

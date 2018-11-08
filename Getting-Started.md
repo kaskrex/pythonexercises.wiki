@@ -4,8 +4,11 @@
 * https://www.anaconda.com/download/#linux
 
 **Code Editor**   
-Personally, I prefer Visual Studio Code over any other Integrated Development Environments (IDE) due to its size & performance. You can use IDEs such as Thonny or Pycharm, but I won't be covering them in this tutorial.  
-Download Link: https://code.visualstudio.com/
+Personally, I prefer [Visual Studio Code](https://code.visualstudio.com/) over any other Integrated Development Environments (IDE) due to its size & performance. You can use IDEs such as [Thonny](https://thonny.org/) or [Pycharm](https://www.jetbrains.com/pycharm/download/), but I won't be covering them in this tutorial.  
+ 
+
+**No space on a computer to download a code editor?** 
+No worries, [online IDEs](https://www.tutorialspoint.com/execute_python_online.php) exist too. 
 
 **To run .py files:**
 1. Open Command Line (cmd)/Terminal

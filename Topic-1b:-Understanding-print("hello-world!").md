@@ -2,7 +2,7 @@ In the previous tutorial, we successfully ran a line of code, `print("Hello Worl
 ***
 ## **print()**
 As you can see, it has a pair of circular brackets. This indicates that it's a **function**. A function manipulates whatever you give it (as known as the **input**) within the bracket according to what it was supposed to do. Later on, you'll learn how to create your own function.  
-However, in here, you didn't specify what it should do, so how did it know that it should display (or in other words, print) the things that you typed within the open-inverted commas?  
+However, in here, you didn't specify what the function should do, so how did the computer know that it should display (or in other words, print) the things that you typed within the open-inverted commas?  
 This is because it's a predefined function, so Python immediately knows what to do with your input.  
 Thus, the `print()` function prints your input to the terminal. 
 ***

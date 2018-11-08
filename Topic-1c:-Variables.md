@@ -13,7 +13,7 @@ Output: 1
 Output: hey  
 5. Let's create another variable, y, with a value of 6.
 `y = 6`
-6. And another variable, z, with a value of 6. Oh? Variable y also contains the value of 6, let's make variable z store that value from y.  
+6. And another variable, z, with a value of 6. Oh? Variable y also contains the value of 6, let's make variable z store the value of y.  
 `z = y`
-7. 
-`print(z + y)`
+7. Let's check the values of y & z.
+`print(y, z)`

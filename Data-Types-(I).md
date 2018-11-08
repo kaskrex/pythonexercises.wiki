@@ -2,7 +2,7 @@ In programming, everything is a form of data type. There are multiple datatypes,
 ***
 ## 1. Integer
 Integers are whole numbers, e.g. 30
-## 2. Floating Point Numbers
+## 2. Floating Point Numbers (Float)
 Floating Point Numbers are integers with decimal points, e.g. 1.523 
 ## 3. Boolean
 Boolean is a value that is either `true` or `false`, and is used when it comes to logical computation. 

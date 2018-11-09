@@ -30,6 +30,6 @@ Let's use the knowledge that we've learnt to find out the area of a triangle.
 5. Now to calculate the area using the base & the height & store the result in another variable, area.  
 ` area = (0.5 * base) * height `  
 6. Print the area of the triangle!
-`print(area)`
+`print(area)`  
 Output: 40  
 

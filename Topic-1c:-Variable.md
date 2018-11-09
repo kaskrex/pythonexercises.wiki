@@ -16,4 +16,20 @@ Output: hey
 6. And another variable, z, with a value of 6. Oh? Variable y also contains the value of 6, let's make variable z store the value of y.  
 `z = y`
 7. Let's check the values of y & z.  
-`print(y, z)`
+`print(y, z)`  
+Output: `6 6`  
+***
+### Mini Exercise 2
+Let's use the knowledge that we've learnt to find out the area of a triangle.  
+1. 1. Open up your code editor
+2. Create a file named `M2.py`
+3. Create a variable, base. Assign any value that you like to it. I'll use 8.  
+`base = 8`
+4. Create another variable, height. Assign any value that you like to it. I'll use 10.  
+`height = 10`  
+5. Now to calculate the area using the base & the height & store the result in another variable, area.  
+` area = (0.5 * base) * height `  
+6. Print the area of the triangle!
+`print(area)`
+Output: 40  
+
